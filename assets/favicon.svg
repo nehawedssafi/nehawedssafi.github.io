@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#102e24"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#b88b4a" stroke-width="1.6"/>
+  <path d="M32 9l4.2 6.8 7.8-2.6-2.6 7.8L48.2 25l-6.8 4.2 2.6 7.8-7.8-2.6L32 41.2l-4.2-6.8-7.8 2.6 2.6-7.8L15.8 25l6.8-4.2-2.6-7.8 7.8 2.6Z" fill="none" stroke="#dcc292" stroke-opacity="0.32" stroke-width="1.2" transform="translate(0 7)"/>
+  <text x="32" y="39" text-anchor="middle" fill="#fbf7ef" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" letter-spacing="0.5">N<tspan fill="#dcc292" font-style="italic" font-size="18">&amp;</tspan>S</text>
+</svg>
