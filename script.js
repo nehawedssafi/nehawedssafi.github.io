@@ -37,12 +37,19 @@ soundBtn.addEventListener('click', () => {
   soundLabel.textContent = isPaused ? 'Music On' : 'Music Off';
 });
 
+const countdownTarget = new Date('2027-01-14T11:00:00+05:30').getTime();
+const daysEl = document.getElementById('cd-days');
+const hoursEl = document.getElementById('cd-hours');
+const minsEl = document.getElementById('cd-mins');
+const secsEl = document.getElementById('cd-secs');
+let countdownTimer;
+
 function updateCountdown() {
   if (!countdownEl) return;
-  const target = new Date('2027-01-14T11:00:00+05:30').getTime();
-  const diff = target - Date.now();
+  const diff = countdownTarget - Date.now();
 
   if (diff <= 0) {
+    clearTimeout(countdownTimer);
     countdownEl.outerHTML = '<p class="countdown-note">Today is the day — we can\u2019t wait to celebrate with you.</p>';
     return;
   }
@@ -50,11 +57,16 @@ function updateCountdown() {
   const days = Math.floor(diff / 86400000);
   const hours = Math.floor((diff % 86400000) / 3600000);
   const mins = Math.floor((diff % 3600000) / 60000);
+  const secs = Math.floor((diff % 60000) / 1000);
 
-  document.getElementById('cd-days').textContent = String(days);
-  document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
-  document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+  daysEl.textContent = String(days);
+  hoursEl.textContent = String(hours).padStart(2, '0');
+  minsEl.textContent = String(mins).padStart(2, '0');
+  secsEl.textContent = String(secs).padStart(2, '0');
+
+  countdownTimer = setTimeout(updateCountdown, (diff % 1000) + 15);
 }
 
-updateCountdown();
-setInterval(updateCountdown, 30000);
+if (countdownEl) {
+  updateCountdown();
+}

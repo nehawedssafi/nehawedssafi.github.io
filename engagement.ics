@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Neha and Safi//Invitation//EN
 BEGIN:VEVENT
-UID:wedding-20270114@nehawedssafi
+UID:engagement-20270114@nehawedssafi
 DTSTAMP:20261217T000000Z
 DTSTART:20270114T053000Z
 DTEND:20270114T073000Z
-SUMMARY:Wedding of Neha & Safi
+SUMMARY:Engagement of Neha & Safi
 LOCATION:Saphalyam Cultural Center\, Kilimanoor\, Thiruvananthapuram
 END:VEVENT
 END:VCALENDAR

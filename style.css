@@ -306,10 +306,11 @@ main:focus {
 /* Countdown */
 .countdown {
   display: inline-grid;
-  grid-template-columns: repeat(3, minmax(4.5rem, 1fr));
-  gap: 0.75rem;
+  grid-template-columns: repeat(4, minmax(clamp(3.6rem, 16vw, 4.75rem), 1fr));
+  gap: clamp(0.45rem, 2.5vw, 0.75rem);
+  max-width: 100%;
   margin-top: 2.25rem;
-  padding: 1rem 1.4rem;
+  padding: 1rem clamp(0.9rem, 4vw, 1.4rem);
   background: var(--ivory-card);
   border: 1px solid var(--gold-soft);
   border-radius: 1rem;
@@ -328,7 +329,7 @@ main:focus {
   margin-top: 0.3rem;
   font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: clamp(0.08em, 0.4vw, 0.16em);
   text-transform: uppercase;
   color: var(--muted);
 }
