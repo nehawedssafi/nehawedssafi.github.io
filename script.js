@@ -37,7 +37,7 @@ soundBtn.addEventListener('click', () => {
   soundLabel.textContent = isPaused ? 'Music On' : 'Music Off';
 });
 
-const countdownTarget = new Date('2027-01-14T11:00:00+05:30').getTime();
+const countdownTarget = new Date('2027-01-14T11:30:00+05:30').getTime();
 const daysEl = document.getElementById('cd-days');
 const hoursEl = document.getElementById('cd-hours');
 const minsEl = document.getElementById('cd-mins');
